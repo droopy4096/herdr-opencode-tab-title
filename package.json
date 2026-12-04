@@ -1,0 +1,18 @@
+{
+  "name": "herdr-opencode-tab-title",
+  "version": "0.1.0",
+  "description": "opencode TUI plugin that labels the herdr tab as \"<position>:<short-session-slug>\"",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/droopy4096/herdr-opencode-tab-title.git"
+  },
+  "keywords": ["opencode", "herdr", "plugin", "tui"]
+}
